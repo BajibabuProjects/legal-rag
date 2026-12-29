@@ -337,7 +337,7 @@ not general production throughput or cold-start performance.
 
 ### 1. Clone the Repository
 
-    git clone <repository-url>
+    git clone https://github.com/BajibabuProjects/legal-rag.git
     cd legal-rag
 
 ### 2. Configure Environment Variables
