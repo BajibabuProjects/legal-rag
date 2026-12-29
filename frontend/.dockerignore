@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+test_client.py
+test_ui.py

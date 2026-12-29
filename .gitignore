@@ -1,0 +1,55 @@
+cat > .gitignore <<'EOF'
+# Python virtual environments
+.venv/
+.venv*/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Local AI tools
+.agents/
+.claude/
+
+# IDE
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Persistent storage and model cache
+qdrant_storage/
+redis_data/
+model_cache/
+.fastembed_cache/
+.cache/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Jupyter
+.ipynb_checkpoints/
+EOF

@@ -1,0 +1,89 @@
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.15.0
+    container_name: legal-rag-qdrant
+
+    ports:
+      - "127.0.0.1:6333:6333"
+      - "127.0.0.1:6334:6334"
+
+    volumes:
+      - qdrant_storage:/qdrant/storage
+
+    restart: unless-stopped
+
+  redis:
+    image: redis:7.4-alpine
+    container_name: legal-rag-redis
+
+    ports:
+      - "127.0.0.1:6379:6379"
+
+    command:
+      - redis-server
+      - --maxmemory
+      - 256mb
+      - --maxmemory-policy
+      - allkeys-lru
+
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+
+    restart: unless-stopped
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: legal-rag-api:1.0
+    container_name: legal-rag-api
+
+    ports:
+      - "127.0.0.1:8000:8000"
+
+    env_file:
+      - .env
+
+    environment:
+      QDRANT_URL: http://qdrant:6333
+      REDIS_URL: redis://redis:6379/0
+      FASTEMBED_CACHE_PATH: /model-cache
+
+    depends_on:
+      qdrant:
+        condition: service_started
+      redis:
+        condition: service_healthy
+
+    restart: unless-stopped
+
+    volumes:
+      - model_cache:/model-cache
+      - ./documents:/app/documents:ro
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+
+    image: legal-rag-frontend:1.0
+    container_name: legal-rag-frontend
+
+    ports:
+      - "127.0.0.1:8501:8501"
+
+    environment:
+      API_BASE_URL: http://api:8000
+
+    depends_on:
+      - api
+
+    restart: unless-stopped
+
+volumes:
+  qdrant_storage:
+  model_cache:

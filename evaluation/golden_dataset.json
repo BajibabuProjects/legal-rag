@@ -1,0 +1,83 @@
+
+[
+    {
+        "id": "Q001",
+        "question": "What is the termination notice period for convenience?",
+        "expected_answer": "Either party may terminate the agreement for convenience by providing 90 days' prior written notice.",
+        "expected_chunk_ids": [4],
+        "answerable": true,
+        "category": "direct"
+    },
+    {
+        "id": "Q002",
+        "question": "How can I cancel my contract?",
+        "expected_answer": "Either party may terminate the agreement for convenience by providing 90 days' prior written notice. The non-breaching party may terminate the agreement if a material breach is not remedied within 15 calendar days of written notice.",
+        "expected_chunk_ids": [4, 5],
+        "answerable": true,
+        "category": "semantic"
+    },
+    {
+        "id": "Q003",
+        "question": "When should invoices be paid?",
+        "expected_answer": "All invoices shall be paid within 30 calendar days from the invoice date.",
+        "expected_chunk_ids": [2],
+        "answerable": true,
+        "category": "direct"
+    },
+    {
+        "id": "Q004",
+        "question": "99.9%",
+        "expected_answer": "The service provider shall maintain monthly service availability of 99.9%.",
+        "expected_chunk_ids": [7],
+        "answerable": true,
+        "category": "keyword"
+    },
+    {
+        "id": "Q005",
+        "question": "How long must proprietary information remain confidential?",
+        "expected_answer": "Proprietary information must remain confidential for five years following termination.",
+        "expected_chunk_ids": [3],
+        "answerable": true,
+        "category": "semantic"
+    },
+    {
+        "id": "Q006",
+        "question": "Which laws govern the agreement?",
+        "expected_answer": "The agreement shall be governed by the laws of England and Wales.",
+        "expected_chunk_ids": [10],
+        "answerable": true,
+        "category": "direct"
+    },
+    {
+        "id": "Q007",
+        "question": "What is the data retention period and how must customer data be protected?",
+        "expected_answer": "Customer data shall be retained for 180 days following termination of the agreement. Customer data shall be encrypted at rest and in transit.",
+        "expected_chunk_ids": [8, 9],
+        "answerable": true,
+        "category": "multi_clause"
+    },
+    {
+        "id": "Q008",
+        "question": "Is the termination notice period for convenience 60 days?",
+        "expected_answer": "No. The termination notice period for convenience is 90 days' prior written notice, not 60 days.",
+        "expected_chunk_ids": [4],
+        "answerable": true,
+        "category": "misleading"
+    },
+    {
+        "id": "Q009",
+        "question": "What is the employee vacation policy?",
+        "expected_answer": null,
+        "expected_chunk_ids": [],
+        "answerable": false,
+        "category": "unanswerable"
+    },
+    {
+        "id": "Q010",
+        "question": "What is the company's maternity leave policy?",
+        "expected_answer": null,
+        "expected_chunk_ids": [],
+        "answerable": false,
+        "category": "unanswerable"
+    }
+]

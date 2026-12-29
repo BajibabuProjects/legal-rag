@@ -1,0 +1,250 @@
+[
+    {
+        "id": "Q001",
+        "question": "What is the termination notice period for convenience?",
+        "answerable": true,
+        "expected_chunk_ids": [
+            4
+        ],
+        "chunks": [
+            {
+                "chunk_id": 4,
+                "section": "4. Termination for Convenience",
+                "rerank_score": 6.200579643249512
+            },
+            {
+                "chunk_id": 5,
+                "section": "5. Termination for Breach",
+                "rerank_score": -2.7232375144958496
+            },
+            {
+                "chunk_id": 3,
+                "section": "3. Confidentiality",
+                "rerank_score": -5.751705646514893
+            }
+        ]
+    },
+    {
+        "id": "Q002",
+        "question": "How can I cancel my contract?",
+        "answerable": true,
+        "expected_chunk_ids": [
+            4,
+            5
+        ],
+        "chunks": [
+            {
+                "chunk_id": 4,
+                "section": "4. Termination for Convenience",
+                "rerank_score": -3.472188949584961
+            },
+            {
+                "chunk_id": 5,
+                "section": "5. Termination for Breach",
+                "rerank_score": -5.186855316162109
+            },
+            {
+                "chunk_id": 8,
+                "section": "8. Data Retention",
+                "rerank_score": -9.924613952636719
+            }
+        ]
+    },
+    {
+        "id": "Q003",
+        "question": "When should invoices be paid?",
+        "answerable": true,
+        "expected_chunk_ids": [
+            2
+        ],
+        "chunks": [
+            {
+                "chunk_id": 2,
+                "section": "2. Payment Terms",
+                "rerank_score": 8.746447563171387
+            },
+            {
+                "chunk_id": 6,
+                "section": "6. Limitation of Liability",
+                "rerank_score": -6.1960768699646
+            },
+            {
+                "chunk_id": 3,
+                "section": "3. Confidentiality",
+                "rerank_score": -10.27079963684082
+            }
+        ]
+    },
+    {
+        "id": "Q004",
+        "question": "99.9%",
+        "answerable": true,
+        "expected_chunk_ids": [
+            7
+        ],
+        "chunks": [
+            {
+                "chunk_id": 7,
+                "section": "7. Service Level Agreement",
+                "rerank_score": 6.516043663024902
+            },
+            {
+                "chunk_id": 2,
+                "section": "2. Payment Terms",
+                "rerank_score": -9.025096893310547
+            },
+            {
+                "chunk_id": 6,
+                "section": "6. Limitation of Liability",
+                "rerank_score": -11.206210136413574
+            }
+        ]
+    },
+    {
+        "id": "Q005",
+        "question": "How long must proprietary information remain confidential?",
+        "answerable": true,
+        "expected_chunk_ids": [
+            3
+        ],
+        "chunks": [
+            {
+                "chunk_id": 3,
+                "section": "3. Confidentiality",
+                "rerank_score": 9.533446311950684
+            },
+            {
+                "chunk_id": 8,
+                "section": "8. Data Retention",
+                "rerank_score": -1.6744593381881714
+            },
+            {
+                "chunk_id": 5,
+                "section": "5. Termination for Breach",
+                "rerank_score": -4.472888946533203
+            }
+        ]
+    },
+    {
+        "id": "Q006",
+        "question": "Which laws govern the agreement?",
+        "answerable": true,
+        "expected_chunk_ids": [
+            10
+        ],
+        "chunks": [
+            {
+                "chunk_id": 10,
+                "section": "10. Governing Law",
+                "rerank_score": 7.660449504852295
+            },
+            {
+                "chunk_id": 7,
+                "section": "7. Service Level Agreement",
+                "rerank_score": -5.841388702392578
+            },
+            {
+                "chunk_id": 4,
+                "section": "4. Termination for Convenience",
+                "rerank_score": -6.384673118591309
+            }
+        ]
+    },
+    {
+        "id": "Q007",
+        "question": "What is the data retention period and how must customer data be protected?",
+        "answerable": true,
+        "expected_chunk_ids": [
+            8,
+            9
+        ],
+        "chunks": [
+            {
+                "chunk_id": 8,
+                "section": "8. Data Retention",
+                "rerank_score": 5.500645637512207
+            },
+            {
+                "chunk_id": 9,
+                "section": "9. Data Protection",
+                "rerank_score": 4.004438400268555
+            },
+            {
+                "chunk_id": 3,
+                "section": "3. Confidentiality",
+                "rerank_score": -6.610637664794922
+            }
+        ]
+    },
+    {
+        "id": "Q008",
+        "question": "Is the termination notice period for convenience 60 days?",
+        "answerable": true,
+        "expected_chunk_ids": [
+            4
+        ],
+        "chunks": [
+            {
+                "chunk_id": 4,
+                "section": "4. Termination for Convenience",
+                "rerank_score": 5.195119857788086
+            },
+            {
+                "chunk_id": 5,
+                "section": "5. Termination for Breach",
+                "rerank_score": -2.8225724697113037
+            },
+            {
+                "chunk_id": 8,
+                "section": "8. Data Retention",
+                "rerank_score": -5.577856063842773
+            }
+        ]
+    },
+    {
+        "id": "Q009",
+        "question": "What is the employee vacation policy?",
+        "answerable": false,
+        "expected_chunk_ids": [],
+        "chunks": [
+            {
+                "chunk_id": 7,
+                "section": "7. Service Level Agreement",
+                "rerank_score": -10.79102897644043
+            },
+            {
+                "chunk_id": 6,
+                "section": "6. Limitation of Liability",
+                "rerank_score": -10.849485397338867
+            },
+            {
+                "chunk_id": 4,
+                "section": "4. Termination for Convenience",
+                "rerank_score": -10.85942554473877
+            }
+        ]
+    },
+    {
+        "id": "Q010",
+        "question": "What is the company's maternity leave policy?",
+        "answerable": false,
+        "expected_chunk_ids": [],
+        "chunks": [
+            {
+                "chunk_id": 7,
+                "section": "7. Service Level Agreement",
+                "rerank_score": -10.236710548400879
+            },
+            {
+                "chunk_id": 4,
+                "section": "4. Termination for Convenience",
+                "rerank_score": -10.4854097366333
+            },
+            {
+                "chunk_id": 3,
+                "section": "3. Confidentiality",
+                "rerank_score": -10.55860424041748
+            }
+        ]
+    }
+]

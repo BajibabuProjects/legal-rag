@@ -1,0 +1,48 @@
+
+# Virtual environments
+.venv
+.venv*
+venv
+
+# Git
+.git
+.gitignore
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__
+**/__pycache__
+*.pyc
+.pytest_cache
+
+# Local AI tools
+.agents/
+.claude/
+
+# IDE and OS
+.DS_Store
+.idea
+.vscode
+
+# Persistent storage
+qdrant_storage/
+redis_data/
+model_cache/
+.cache/
+
+# Runtime exclusions
+documents/
+evaluation/
+frontend/
+tests/
+experiments/
+
+# Logs
+*.log
+*.tmp

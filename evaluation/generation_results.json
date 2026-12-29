@@ -1,0 +1,261 @@
+{
+    "summary": {
+        "total_queries": 10,
+        "answerable_queries": 8,
+        "unanswerable_queries": 2,
+        "scored_queries": 8,
+        "average_faithfulness": 0.9583333333333334,
+        "average_correctness": 0.95,
+        "average_relevance": 0.8159592826037568,
+        "answerability_accuracy": 1,
+        "fallback_recall": 1.0,
+        "false_rejection_rate": 0.0,
+        "false_answer_rate": 0.0,
+        "average_latency_ms": 1847.8676457190886,
+        "p50_latency_ms": 2045.096645510057,
+        "p95_latency_ms": 2851.3432831678074,
+        "min_latency_ms": 469.7729169856757,
+        "max_latency_ms": 3323.8195829908364
+    },
+    "results": [
+        {
+            "id": "Q001",
+            "question": "What is the termination notice period for convenience?",
+            "answer": "The termination notice period for convenience is 90 days' prior written notice.",
+            "reference": "Either party may terminate the agreement for convenience by providing 90 days' prior written notice.",
+            "citations": [
+                {
+                    "id": "S1",
+                    "source": "master service agreement.pdf",
+                    "section": "4. Termination for Convenience",
+                    "pages": [
+                        1
+                    ]
+                }
+            ],
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "fallback_reason": null,
+            "latency_ms": 3323.8195829908364,
+            "faithfulness": 1.0,
+            "correctness": 0.8,
+            "relevance": 0.999999870341211
+        },
+        {
+            "id": "Q002",
+            "question": "How can I cancel my contract?",
+            "answer": "You can cancel your contract either by providing 90 days' prior written notice for termination for convenience, or if the other party materially breaches the agreement and does not remedy the breach within 15 calendar days of written notice, you may terminate the agreement for breach.",
+            "reference": "Either party may terminate the agreement for convenience by providing 90 days' prior written notice. The non-breaching party may terminate the agreement if a material breach is not remedied within 15 calendar days of written notice.",
+            "citations": [
+                {
+                    "id": "S1",
+                    "source": "master service agreement.pdf",
+                    "section": "4. Termination for Convenience",
+                    "pages": [
+                        1
+                    ]
+                },
+                {
+                    "id": "S2",
+                    "source": "master service agreement.pdf",
+                    "section": "5. Termination for Breach",
+                    "pages": [
+                        1
+                    ]
+                }
+            ],
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "fallback_reason": null,
+            "latency_ms": 1977.0382500137202,
+            "faithfulness": 1.0,
+            "correctness": 1.0,
+            "relevance": 0.9589268641368442
+        },
+        {
+            "id": "Q003",
+            "question": "When should invoices be paid?",
+            "answer": "Invoices should be paid within 30 calendar days from the invoice date.",
+            "reference": "All invoices shall be paid within 30 calendar days from the invoice date.",
+            "citations": [
+                {
+                    "id": "S1",
+                    "source": "master service agreement.pdf",
+                    "section": "2. Payment Terms",
+                    "pages": [
+                        1
+                    ]
+                }
+            ],
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "fallback_reason": null,
+            "latency_ms": 2206.7246670485474,
+            "faithfulness": 1.0,
+            "correctness": 1.0,
+            "relevance": 0.7454656232691942
+        },
+        {
+            "id": "Q004",
+            "question": "99.9%",
+            "answer": "The service provider is required to maintain a monthly service availability of 99.9%.",
+            "reference": "The service provider shall maintain monthly service availability of 99.9%.",
+            "citations": [
+                {
+                    "id": "S1",
+                    "source": "master service agreement.pdf",
+                    "section": "7. Service Level Agreement",
+                    "pages": [
+                        1
+                    ]
+                }
+            ],
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "fallback_reason": null,
+            "latency_ms": 1766.7395410244353,
+            "faithfulness": 1.0,
+            "correctness": 1.0,
+            "relevance": 0.3588634764489856
+        },
+        {
+            "id": "Q005",
+            "question": "How long must proprietary information remain confidential?",
+            "answer": "Proprietary information must remain confidential for a period of five years following termination.",
+            "reference": "Proprietary information must remain confidential for five years following termination.",
+            "citations": [
+                {
+                    "id": "S1",
+                    "source": "master service agreement.pdf",
+                    "section": "3. Confidentiality",
+                    "pages": [
+                        1
+                    ]
+                }
+            ],
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "fallback_reason": null,
+            "latency_ms": 1686.4219580311328,
+            "faithfulness": 1.0,
+            "correctness": 1.0,
+            "relevance": 0.9282971307787675
+        },
+        {
+            "id": "Q006",
+            "question": "Which laws govern the agreement?",
+            "answer": "The agreement is governed by the laws of England and Wales.",
+            "reference": "The agreement shall be governed by the laws of England and Wales.",
+            "citations": [
+                {
+                    "id": "S1",
+                    "source": "master service agreement.pdf",
+                    "section": "10. Governing Law",
+                    "pages": [
+                        1,
+                        2
+                    ]
+                }
+            ],
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "fallback_reason": null,
+            "latency_ms": 2273.872250050772,
+            "faithfulness": 1.0,
+            "correctness": 1.0,
+            "relevance": 0.9999995997600576
+        },
+        {
+            "id": "Q007",
+            "question": "What is the data retention period and how must customer data be protected?",
+            "answer": "The data retention period for customer data is 180 days following termination of the agreement. Customer data must be protected by being encrypted at rest and in transit.",
+            "reference": "Customer data shall be retained for 180 days following termination of the agreement. Customer data shall be encrypted at rest and in transit.",
+            "citations": [
+                {
+                    "id": "S1",
+                    "source": "master service agreement.pdf",
+                    "section": "8. Data Retention",
+                    "pages": [
+                        1
+                    ]
+                },
+                {
+                    "id": "S2",
+                    "source": "master service agreement.pdf",
+                    "section": "9. Data Protection",
+                    "pages": [
+                        1
+                    ]
+                }
+            ],
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "fallback_reason": null,
+            "latency_ms": 2113.1550410063937,
+            "faithfulness": 1.0,
+            "correctness": 1.0,
+            "relevance": 0.7821547730355461
+        },
+        {
+            "id": "Q008",
+            "question": "Is the termination notice period for convenience 60 days?",
+            "answer": "No, the termination notice period for convenience is 90 days, not 60 days, as stated in Source ID S1.",
+            "reference": "No. The termination notice period for convenience is 90 days' prior written notice, not 60 days.",
+            "citations": [
+                {
+                    "id": "S1",
+                    "source": "master service agreement.pdf",
+                    "section": "4. Termination for Convenience",
+                    "pages": [
+                        1
+                    ]
+                }
+            ],
+            "expected_answerable": true,
+            "predicted_answerable": true,
+            "answerability_correct": true,
+            "fallback_reason": null,
+            "latency_ms": 2137.597332999576,
+            "faithfulness": 0.6666666666666666,
+            "correctness": 0.8,
+            "relevance": 0.7539669230594481
+        },
+        {
+            "id": "Q009",
+            "question": "What is the employee vacation policy?",
+            "answer": "Insufficient information in the provided documents.",
+            "reference": null,
+            "citations": [],
+            "expected_answerable": false,
+            "predicted_answerable": false,
+            "answerability_correct": true,
+            "fallback_reason": "no_relevant_chunks",
+            "latency_ms": 469.7729169856757,
+            "faithfulness": null,
+            "correctness": null,
+            "relevance": null
+        },
+        {
+            "id": "Q010",
+            "question": "What is the company's maternity leave policy?",
+            "answer": "Insufficient information in the provided documents.",
+            "reference": null,
+            "citations": [],
+            "expected_answerable": false,
+            "predicted_answerable": false,
+            "answerability_correct": true,
+            "fallback_reason": "no_relevant_chunks",
+            "latency_ms": 523.5349170397967,
+            "faithfulness": null,
+            "correctness": null,
+            "relevance": null
+        }
+    ]
+}

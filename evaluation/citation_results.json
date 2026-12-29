@@ -1,0 +1,153 @@
+{
+    "summary": {
+        "total_evaluated": 8,
+        "average_citation_precision": 1.0,
+        "average_citation_recall": 1.0,
+        "citation_coverage": 1,
+        "exact_citation_match": 1
+    },
+    "results": [
+        {
+            "id": "Q001",
+            "question": "What is the termination notice period for convenience?",
+            "expected_ids": [
+                4
+            ],
+            "cited_ids": [
+                4
+            ],
+            "correct_ids": [
+                4
+            ],
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "has_citations": true,
+            "exact_match": true
+        },
+        {
+            "id": "Q002",
+            "question": "How can I cancel my contract?",
+            "expected_ids": [
+                4,
+                5
+            ],
+            "cited_ids": [
+                4,
+                5
+            ],
+            "correct_ids": [
+                4,
+                5
+            ],
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "has_citations": true,
+            "exact_match": true
+        },
+        {
+            "id": "Q003",
+            "question": "When should invoices be paid?",
+            "expected_ids": [
+                2
+            ],
+            "cited_ids": [
+                2
+            ],
+            "correct_ids": [
+                2
+            ],
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "has_citations": true,
+            "exact_match": true
+        },
+        {
+            "id": "Q004",
+            "question": "99.9%",
+            "expected_ids": [
+                7
+            ],
+            "cited_ids": [
+                7
+            ],
+            "correct_ids": [
+                7
+            ],
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "has_citations": true,
+            "exact_match": true
+        },
+        {
+            "id": "Q005",
+            "question": "How long must proprietary information remain confidential?",
+            "expected_ids": [
+                3
+            ],
+            "cited_ids": [
+                3
+            ],
+            "correct_ids": [
+                3
+            ],
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "has_citations": true,
+            "exact_match": true
+        },
+        {
+            "id": "Q006",
+            "question": "Which laws govern the agreement?",
+            "expected_ids": [
+                10
+            ],
+            "cited_ids": [
+                10
+            ],
+            "correct_ids": [
+                10
+            ],
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "has_citations": true,
+            "exact_match": true
+        },
+        {
+            "id": "Q007",
+            "question": "What is the data retention period and how must customer data be protected?",
+            "expected_ids": [
+                8,
+                9
+            ],
+            "cited_ids": [
+                8,
+                9
+            ],
+            "correct_ids": [
+                8,
+                9
+            ],
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "has_citations": true,
+            "exact_match": true
+        },
+        {
+            "id": "Q008",
+            "question": "Is the termination notice period for convenience 60 days?",
+            "expected_ids": [
+                4
+            ],
+            "cited_ids": [
+                4
+            ],
+            "correct_ids": [
+                4
+            ],
+            "citation_precision": 1.0,
+            "citation_recall": 1.0,
+            "has_citations": true,
+            "exact_match": true
+        }
+    ]
+}

@@ -1,0 +1,590 @@
+{
+    "dense": {
+        "summary": {
+            "total_queries": 10,
+            "hit_at_3": 1,
+            "mrr_at_3": 1.0,
+            "precision_at_3": 0.41666666666666663,
+            "recall_at_3": 1.0,
+            "unanswerable_rejection_rate": 0.0,
+            "answerable_false_rejection_rate": 0.0,
+            "avg_latency_ms": 431.3929916010238,
+            "p50_latency_ms": 402.6891250105109,
+            "p95_latency_ms": 585.9119956265204
+        },
+        "records": [
+            {
+                "id": "Q001",
+                "question": "What is the termination notice period for convenience?",
+                "category": "direct",
+                "answerable": true,
+                "expected_ids": [
+                    4
+                ],
+                "retrieved_ids": [
+                    4,
+                    5,
+                    3
+                ],
+                "latency_ms": 519.0971249830909,
+                "hit": 1,
+                "rr": 1.0,
+                "precision": 0.3333333333333333,
+                "recall": 1.0
+            },
+            {
+                "id": "Q002",
+                "question": "How can I cancel my contract?",
+                "category": "semantic",
+                "answerable": true,
+                "expected_ids": [
+                    4,
+                    5
+                ],
+                "retrieved_ids": [
+                    4,
+                    5,
+                    8
+                ],
+                "latency_ms": 640.5787079711445,
+                "hit": 1,
+                "rr": 1.0,
+                "precision": 0.6666666666666666,
+                "recall": 1.0
+            },
+            {
+                "id": "Q003",
+                "question": "When should invoices be paid?",
+                "category": "direct",
+                "answerable": true,
+                "expected_ids": [
+                    2
+                ],
+                "retrieved_ids": [
+                    2,
+                    6,
+                    8
+                ],
+                "latency_ms": 389.15062497835606,
+                "hit": 1,
+                "rr": 1.0,
+                "precision": 0.3333333333333333,
+                "recall": 1.0
+            },
+            {
+                "id": "Q004",
+                "question": "99.9%",
+                "category": "keyword",
+                "answerable": true,
+                "expected_ids": [
+                    7
+                ],
+                "retrieved_ids": [
+                    7,
+                    9,
+                    3
+                ],
+                "latency_ms": 407.0901250233874,
+                "hit": 1,
+                "rr": 1.0,
+                "precision": 0.3333333333333333,
+                "recall": 1.0
+            },
+            {
+                "id": "Q005",
+                "question": "How long must proprietary information remain confidential?",
+                "category": "semantic",
+                "answerable": true,
+                "expected_ids": [
+                    3
+                ],
+                "retrieved_ids": [
+                    3,
+                    8,
+                    6
+                ],
+                "latency_ms": 398.28812499763444,
+                "hit": 1,
+                "rr": 1.0,
+                "precision": 0.3333333333333333,
+                "recall": 1.0
+            },
+            {
+                "id": "Q006",
+                "question": "Which laws govern the agreement?",
+                "category": "direct",
+                "answerable": true,
+                "expected_ids": [
+                    10
+                ],
+                "retrieved_ids": [
+                    10,
+                    3,
+                    6
+                ],
+                "latency_ms": 486.3900000345893,
+                "hit": 1,
+                "rr": 1.0,
+                "precision": 0.3333333333333333,
+                "recall": 1.0
+            },
+            {
+                "id": "Q007",
+                "question": "What is the data retention period and how must customer data be protected?",
+                "category": "multi_clause",
+                "answerable": true,
+                "expected_ids": [
+                    8,
+                    9
+                ],
+                "retrieved_ids": [
+                    8,
+                    9,
+                    3
+                ],
+                "latency_ms": 410.64220800762996,
+                "hit": 1,
+                "rr": 1.0,
+                "precision": 0.6666666666666666,
+                "recall": 1.0
+            },
+            {
+                "id": "Q008",
+                "question": "Is the termination notice period for convenience 60 days?",
+                "category": "misleading",
+                "answerable": true,
+                "expected_ids": [
+                    4
+                ],
+                "retrieved_ids": [
+                    4,
+                    5,
+                    8
+                ],
+                "latency_ms": 380.8424579910934,
+                "hit": 1,
+                "rr": 1.0,
+                "precision": 0.3333333333333333,
+                "recall": 1.0
+            },
+            {
+                "id": "Q009",
+                "question": "What is the employee vacation policy?",
+                "category": "unanswerable",
+                "answerable": false,
+                "expected_ids": [],
+                "retrieved_ids": [
+                    3,
+                    8,
+                    4
+                ],
+                "latency_ms": 340.570459025912
+            },
+            {
+                "id": "Q010",
+                "question": "What is the company's maternity leave policy?",
+                "category": "unanswerable",
+                "answerable": false,
+                "expected_ids": [],
+                "retrieved_ids": [
+                    3,
+                    8,
+                    4
+                ],
+                "latency_ms": 341.2800829974003
+            }
+        ]
+    },
+    "hybrid": {
+        "summary": {
+            "total_queries": 10,
+            "hit_at_3": 1,
+            "mrr_at_3": 1.0,
+            "precision_at_3": 0.41666666666666663,
+            "recall_at_3": 1.0,
+            "unanswerable_rejection_rate": 0.0,
+            "answerable_false_rejection_rate": 0.0,
+            "avg_latency_ms": 372.1317708026618,
+            "p50_latency_ms": 371.0580205079168,
+            "p95_latency_ms": 402.60202081117313
+        },
+        "records": [
+            {
+                "id": "Q001",
+                "question": "What is the termination notice period for convenience?",
+                "category": "direct",
+                "answerable": true,
+                "expected_ids": [
+                    4
+                ],
+                "retrieved_ids": [
+                    4,
+                    5,
+                    3
+                ],
+                "latency_ms": 349.5782919926569,
+                "hit": 1,
+                "rr": 1.0,
+                "precision": 0.3333333333333333,
+                "recall": 1.0
+            },
+            {
+                "id": "Q002",
+                "question": "How can I cancel my contract?",
+                "category": "semantic",
+                "answerable": true,
+                "expected_ids": [
+                    4,
+                    5
+                ],
+                "retrieved_ids": [
+                    4,
+                    5,
+                    8
+                ],
+                "latency_ms": 377.89120798697695,
+                "hit": 1,
+                "rr": 1.0,
+                "precision": 0.6666666666666666,
+                "recall": 1.0
+            },
+            {
+                "id": "Q003",
+                "question": "When should invoices be paid?",
+                "category": "direct",
+                "answerable": true,
+                "expected_ids": [
+                    2
+                ],
+                "retrieved_ids": [
+                    2,
+                    6,
+                    8
+                ],
+                "latency_ms": 386.70837495010346,
+                "hit": 1,
+                "rr": 1.0,
+                "precision": 0.3333333333333333,
+                "recall": 1.0
+            },
+            {
+                "id": "Q004",
+                "question": "99.9%",
+                "category": "keyword",
+                "answerable": true,
+                "expected_ids": [
+                    7
+                ],
+                "retrieved_ids": [
+                    7,
+                    9,
+                    3
+                ],
+                "latency_ms": 361.9832090334967,
+                "hit": 1,
+                "rr": 1.0,
+                "precision": 0.3333333333333333,
+                "recall": 1.0
+            },
+            {
+                "id": "Q005",
+                "question": "How long must proprietary information remain confidential?",
+                "category": "semantic",
+                "answerable": true,
+                "expected_ids": [
+                    3
+                ],
+                "retrieved_ids": [
+                    3,
+                    8,
+                    6
+                ],
+                "latency_ms": 342.691375000868,
+                "hit": 1,
+                "rr": 1.0,
+                "precision": 0.3333333333333333,
+                "recall": 1.0
+            },
+            {
+                "id": "Q006",
+                "question": "Which laws govern the agreement?",
+                "category": "direct",
+                "answerable": true,
+                "expected_ids": [
+                    10
+                ],
+                "retrieved_ids": [
+                    10,
+                    8,
+                    4
+                ],
+                "latency_ms": 365.9410410327837,
+                "hit": 1,
+                "rr": 1.0,
+                "precision": 0.3333333333333333,
+                "recall": 1.0
+            },
+            {
+                "id": "Q007",
+                "question": "What is the data retention period and how must customer data be protected?",
+                "category": "multi_clause",
+                "answerable": true,
+                "expected_ids": [
+                    8,
+                    9
+                ],
+                "retrieved_ids": [
+                    9,
+                    8,
+                    3
+                ],
+                "latency_ms": 403.43470801599324,
+                "hit": 1,
+                "rr": 1.0,
+                "precision": 0.6666666666666666,
+                "recall": 1.0
+            },
+            {
+                "id": "Q008",
+                "question": "Is the termination notice period for convenience 60 days?",
+                "category": "misleading",
+                "answerable": true,
+                "expected_ids": [
+                    4
+                ],
+                "retrieved_ids": [
+                    4,
+                    5,
+                    8
+                ],
+                "latency_ms": 355.33020802540705,
+                "hit": 1,
+                "rr": 1.0,
+                "precision": 0.3333333333333333,
+                "recall": 1.0
+            },
+            {
+                "id": "Q009",
+                "question": "What is the employee vacation policy?",
+                "category": "unanswerable",
+                "answerable": false,
+                "expected_ids": [],
+                "retrieved_ids": [
+                    3,
+                    8,
+                    4
+                ],
+                "latency_ms": 376.17499998304993
+            },
+            {
+                "id": "Q010",
+                "question": "What is the company's maternity leave policy?",
+                "category": "unanswerable",
+                "answerable": false,
+                "expected_ids": [],
+                "retrieved_ids": [
+                    3,
+                    8,
+                    4
+                ],
+                "latency_ms": 401.5842920052819
+            }
+        ]
+    },
+    "advanced": {
+        "summary": {
+            "total_queries": 10,
+            "hit_at_3": 1,
+            "mrr_at_3": 1.0,
+            "precision_at_3": 0.41666666666666663,
+            "recall_at_3": 1.0,
+            "unanswerable_rejection_rate": 0.0,
+            "answerable_false_rejection_rate": 0.0,
+            "avg_latency_ms": 434.80623340583406,
+            "p50_latency_ms": 425.14474951894954,
+            "p95_latency_ms": 490.67892309394665
+        },
+        "records": [
+            {
+                "id": "Q001",
+                "question": "What is the termination notice period for convenience?",
+                "category": "direct",
+                "answerable": true,
+                "expected_ids": [
+                    4
+                ],
+                "retrieved_ids": [
+                    4,
+                    5,
+                    3
+                ],
+                "latency_ms": 423.28070901567116,
+                "hit": 1,
+                "rr": 1.0,
+                "precision": 0.3333333333333333,
+                "recall": 1.0
+            },
+            {
+                "id": "Q002",
+                "question": "How can I cancel my contract?",
+                "category": "semantic",
+                "answerable": true,
+                "expected_ids": [
+                    4,
+                    5
+                ],
+                "retrieved_ids": [
+                    4,
+                    5,
+                    8
+                ],
+                "latency_ms": 522.2196669783443,
+                "hit": 1,
+                "rr": 1.0,
+                "precision": 0.6666666666666666,
+                "recall": 1.0
+            },
+            {
+                "id": "Q003",
+                "question": "When should invoices be paid?",
+                "category": "direct",
+                "answerable": true,
+                "expected_ids": [
+                    2
+                ],
+                "retrieved_ids": [
+                    2,
+                    6,
+                    3
+                ],
+                "latency_ms": 452.12912501301616,
+                "hit": 1,
+                "rr": 1.0,
+                "precision": 0.3333333333333333,
+                "recall": 1.0
+            },
+            {
+                "id": "Q004",
+                "question": "99.9%",
+                "category": "keyword",
+                "answerable": true,
+                "expected_ids": [
+                    7
+                ],
+                "retrieved_ids": [
+                    7,
+                    2,
+                    6
+                ],
+                "latency_ms": 425.97170802764595,
+                "hit": 1,
+                "rr": 1.0,
+                "precision": 0.3333333333333333,
+                "recall": 1.0
+            },
+            {
+                "id": "Q005",
+                "question": "How long must proprietary information remain confidential?",
+                "category": "semantic",
+                "answerable": true,
+                "expected_ids": [
+                    3
+                ],
+                "retrieved_ids": [
+                    3,
+                    8,
+                    5
+                ],
+                "latency_ms": 441.93833402823657,
+                "hit": 1,
+                "rr": 1.0,
+                "precision": 0.3333333333333333,
+                "recall": 1.0
+            },
+            {
+                "id": "Q006",
+                "question": "Which laws govern the agreement?",
+                "category": "direct",
+                "answerable": true,
+                "expected_ids": [
+                    10
+                ],
+                "retrieved_ids": [
+                    10,
+                    7,
+                    4
+                ],
+                "latency_ms": 396.5656670043245,
+                "hit": 1,
+                "rr": 1.0,
+                "precision": 0.3333333333333333,
+                "recall": 1.0
+            },
+            {
+                "id": "Q007",
+                "question": "What is the data retention period and how must customer data be protected?",
+                "category": "multi_clause",
+                "answerable": true,
+                "expected_ids": [
+                    8,
+                    9
+                ],
+                "retrieved_ids": [
+                    8,
+                    9,
+                    3
+                ],
+                "latency_ms": 415.1733329636045,
+                "hit": 1,
+                "rr": 1.0,
+                "precision": 0.6666666666666666,
+                "recall": 1.0
+            },
+            {
+                "id": "Q008",
+                "question": "Is the termination notice period for convenience 60 days?",
+                "category": "misleading",
+                "answerable": true,
+                "expected_ids": [
+                    4
+                ],
+                "retrieved_ids": [
+                    4,
+                    5,
+                    8
+                ],
+                "latency_ms": 433.94183402415365,
+                "hit": 1,
+                "rr": 1.0,
+                "precision": 0.3333333333333333,
+                "recall": 1.0
+            },
+            {
+                "id": "Q009",
+                "question": "What is the employee vacation policy?",
+                "category": "unanswerable",
+                "answerable": false,
+                "expected_ids": [],
+                "retrieved_ids": [
+                    7,
+                    6,
+                    4
+                ],
+                "latency_ms": 424.31779101025313
+            },
+            {
+                "id": "Q010",
+                "question": "What is the company's maternity leave policy?",
+                "category": "unanswerable",
+                "answerable": false,
+                "expected_ids": [],
+                "retrieved_ids": [
+                    7,
+                    4,
+                    3
+                ],
+                "latency_ms": 412.5241659930907
+            }
+        ]
+    }
+}
